@@ -1,0 +1,4 @@
+[
+ { "type": "roster_update", "message": "Pilot schedule updated" },
+ { "type": "dispatch_approval", "message": "Flight dispatch approved" }
+]
